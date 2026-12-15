@@ -53,3 +53,10 @@ Multiple replications and confidence intervals; multiple servers; time-varying d
 **Skills demonstrated:** Python, quantitative simulation, scenarios, KPIs, operations analytics, visualization.
 
 **Author:** Mírian Kelly Miranda Drago
+
+
+---
+
+## Related project: Aether — Climate & Energy Investment Intelligence Agent
+
+[Explore Aether](aether/README.md): a separate evidence-first Python agent prototype for investigating unusual German electricity prices using public market and weather data, bounded tool orchestration and auditable revenue scenarios. Five offline tests passed; live-data and local LLM validation remain outstanding.
